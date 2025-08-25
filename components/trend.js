@@ -25,7 +25,7 @@ export default function Trend({type, amount, prevAmount}) {
         }).format(amount);
 
 
-    return <div>
+    return <div className="ring rounded ring-green-500  w-3/4 p-8">
         <div className={`font-semibold ${colorClasses[type]}`}>{type}</div>
         <div className={`text-2xl font-semibold text-black dark:text-white mb-2`}>
             {amount ? formatCurrency(amount) : formatCurrency(0)}
